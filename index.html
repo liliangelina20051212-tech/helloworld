@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>你好，世界</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fa;
+      --text: #1f2933;
+      --accent: #2563eb;
+      --card: #ffffff;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top left, #e0f2fe, #f5f7fa 40%),
+        radial-gradient(circle at bottom right, #e5e7eb, #f5f7fa 40%);
+      color: var(--text);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+      padding: 32px 36px;
+      max-width: 540px;
+      width: 90%;
+      backdrop-filter: blur(6px);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.4rem;
+      letter-spacing: 0.05em;
+    }
+
+    p {
+      margin: 6px 0;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+
+    .accent {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 12px;
+      font-weight: 600;
+      box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18);
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>你好，世界！</h1>
+    <p>這個小小的頁面已經改成中文介面，方便以中文閱讀的使用者快速了解內容。</p>
+    <p>將這個檔案以瀏覽器開啟即可看到中文版本的問候與說明。</p>
+    <span class="accent">歡迎使用</span>
+  </main>
+</body>
+</html>
